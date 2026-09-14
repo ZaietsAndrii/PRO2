@@ -1,0 +1,52 @@
+dies_entre 7/9/2026 19/12/2026
+dies_entre 7/8/2026 7/8/2026
+dies_entre 19/12/2026 7/9/2026
+dies_entre 28/2/2026 1/3/2026
+dies_entre 28/2/2024 1/3/2024
+dies_entre 1/1/2024 1/1/2025
+dies_entre 1/1/2025 1/1/2026
+dies_entre 31/12/2026 1/1/2027
+dies_entre 1/1/1970 2/1/1970
+dies_entre 1/1/1970 1/1/2026
+dies_entre 31/1/2026 1/2/2026
+dies_entre 30/4/2026 1/5/2026
+dies_entre 31/7/2026 1/8/2026
+dies_entre 31/1/2026 31/3/2026
+dies_entre 28/2/2024 29/2/2024
+dies_entre 29/2/2024 1/3/2024
+dies_entre 29/2/2024 29/2/2024
+dies_entre 28/2/2000 1/3/2000
+dies_entre 28/2/2100 1/3/2100
+dies_entre 1/1/2100 1/1/2101
+dies_entre 29/2/2024 28/2/2025
+dies_entre 29/2/2024 29/2/2028
+dies_entre 2/1/2026 1/1/2026
+dies_entre 1/1/2027 31/12/2026
+dies_entre 1/3/2024 29/2/2024
+solapen Vacances 1/8/2026 31/8/2026 Curs 7/9/2026 31/5/2027
+solapen Curs 7/9/2026 31/5/2027 Vacances 1/8/2026 31/8/2026
+solapen AdjacentA 1/3/2026 9/3/2026 AdjacentB 10/3/2026 20/3/2026
+solapen TocaA 1/3/2026 10/3/2026 TocaB 10/3/2026 20/3/2026
+solapen TocaB 10/3/2026 20/3/2026 TocaA 1/3/2026 10/3/2026
+solapen Estiu 1/8/2026 31/8/2026 Feina 15/8/2026 15/9/2026
+solapen Feina 15/8/2026 15/9/2026 Estiu 1/8/2026 31/8/2026
+solapen Curs 7/9/2026 31/5/2027 Examens 12/1/2027 20/1/2027
+solapen Examens 12/1/2027 20/1/2027 Curs 7/9/2026 31/5/2027
+solapen CopiaA 1/6/2026 30/6/2026 CopiaB 1/6/2026 30/6/2026
+solapen MateixIni 1/6/2026 10/6/2026 MateixIni2 1/6/2026 30/6/2026
+solapen MateixFi 1/6/2026 30/6/2026 MateixFi2 20/6/2026 30/6/2026
+solapen Eclipsi 12/8/2026 12/8/2026 Estiu 1/8/2026 31/8/2026
+solapen Inici 1/8/2026 1/8/2026 Estiu 1/8/2026 31/8/2026
+solapen Final 31/8/2026 31/8/2026 Estiu 1/8/2026 31/8/2026
+solapen Abans 31/7/2026 31/7/2026 Estiu 1/8/2026 31/8/2026
+solapen Despres 1/9/2026 1/9/2026 Estiu 1/8/2026 31/8/2026
+solapen Aniversari 12/8/2026 12/8/2026 Eclipsi 12/8/2026 12/8/2026
+solapen Dia1 12/8/2026 12/8/2026 Dia2 13/8/2026 13/8/2026
+solapen Nadal 20/12/2026 6/1/2027 CapAny 31/12/2026 1/1/2027
+solapen AnyVell 1/12/2026 31/12/2026 AnyNou 1/1/2027 31/1/2027
+solapen Hivern 1/2/2024 15/3/2024 LeapDay 29/2/2024 29/2/2024
+solapen Epoca 1/1/1970 31/12/2026 Avui 14/9/2026 14/9/2026
+solapen IniLlarg 1/6/2026 30/6/2026 IniCurt 1/6/2026 10/6/2026
+solapen FiCurt 20/6/2026 30/6/2026 FiLlarg 1/6/2026 30/6/2026
+solapen Juny 1/6/2026 30/6/2026 Maig 1/5/2026 31/5/2026
+solapen Reunio 1/4/2026 2/4/2026 Reunio 10/4/2026 11/4/2026

@@ -19,6 +19,7 @@ using std::endl;
 // Pre: cierto
 // Post: si d1 <= d2, devuelve el número de días transcurridos entre d1 y d2
 // (0 si d1 == d2); en caso contrario devuelve -1 (valor inválido).
+// ES: dias_entre  |  EN: days_between
 int dies_entre(const Data& d1, const Data& d2) {
     if (d1.es_posterior_a(d2)) return -1;
 
@@ -29,6 +30,14 @@ int dies_entre(const Data& d1, const Data& d2) {
         i++;
     }
     return i;
+}
+
+bool eventos_solapan(const Event& e1, const Event& e2) {
+    return e1.conte(e2.data_inici()) || 
+    e1.conte(e2.data_final()) || 
+    e2.conte(e1.data_inici()) || 
+    e2.conte(e1.data_final());
+
 }
 
 int main() {
@@ -42,6 +51,13 @@ int main() {
                 cout << "Hi ha " << d << " dies entre " << dini << " i " << dfi << endl;
             else
                 cout << dini << " és posterior a " << dfi << endl;
+        }
+
+        if (op == "solapen") {
+            Event e1, e2;
+            cin >> e1 >> e2;
+            if (eventos_solapan(e1, e2)) cout << "SI" << endl;
+            else cout << "NO" << endl;
         }
     }
 }
