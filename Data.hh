@@ -10,44 +10,43 @@ using std::vector;
 
 class Data {
 public:
-// Constructores
+// Constructoras
 
-// Pre: cert        // d'aqui endavant ometrem la Pre: quan 
-                    // aquesta sigui "Pre: cert" 
-// Post: crea la data 1 de gener de 1970 (és la data base 
-// en sistemes Unix)
+// Pre: cierto        // de aquí en adelante omitiremos la Pre: cuando
+// // ésta sea "Pre: cierto"
+// Post: crea la fecha 1 de enero de 1970 (es la fecha base
+// en sistemas Unix)
 Data();
 
-// Post: crea la data d/m/a si és correcta, p.e., cal que 
-// d <= dies del mes m (p.e., si m=2 
-// llavors 1 <= d <= 28 en anys normals, i 1 <= d <= 29 en anys 
-// de traspàs, etc.); dona error si la data no és vàlida
+// Post: crea la fecha d/m/a si es correcta, p.ej., hace falta que
+// d <= días del mes m (p.ej., si m=2 entonces 1 <= d <= 28 en años
+// normales, y 1 <= d <= 29 en años bisiestos, etc.); da error si la
+// fecha no es válida
 Data(int d, int m, int a);
 
-// Mètodes modificadors
+// Métodos modificadores
 
-// Pre: d = D (d és la data implícita)
-// Post: d = D' sent D' la data del dia següent a D
+// Pre: d = D (d es la fecha implícita)
+// Post: d = D' siendo D' la fecha del día siguiente a D
 void incr(); 
 
 
-// Mètodes consultors
+// Métodos consultores
 
-// Pre: cert
-// Post: retornen el dia del mes,
-// el mes i l'any de la data donada,
-// respectivament
+// Pre: cierto
+// Post: devuelven el día del mes, el mes y el año de la fecha dada,
+// respectivamente
 int dia() const;
 int mes() const;
 int any() const;
 
-// Operadors relacionals (consultors)  
+// Operadores relacionales (consultores)
 
-// Post: retornen cert si i només si la data ímplicita
-// és (cronològicament) anterior, anterior o igual,
-// posterior, posterior o igual, igual o diferent
-// a la data f2, p.e. f1.es_anterior_a(f2) retorna cert
-// ssi f1 és anterior a f2 (f1 < f2) 
+// Post: devuelven cierto si y sólo si la fecha implícita
+// es (cronológicamente) anterior, anterior o igual,
+// posterior, posterior o igual, igual o diferente
+// a la fecha f2, p.ej. f1.es_anterior_a(f2) devuelve cierto
+// sii f1 es anterior a f2 (f1 < f2)
 bool es_anterior_a(const Data& f2) const;
 bool es_anterior_o_igual(const Data& f2) const;
 bool es_posterior_a(const Data& f2) const;
@@ -55,45 +54,45 @@ bool es_posterior_o_igual(const Data& f2) const;
 bool igual(const Data& f2) const;
 bool diferent(const Data& f2) const;
 
-// Mètodes de classe
+// Métodos de clase
 
-// Post: retorna cert ssi la data d pertany aun any de traspàs    
+// Post: devuelve cierto sii la fecha d pertenece a un año bisiesto
 static bool en_any_traspas(const Data& d);
 
 
-// I/O
+// E/S
 
-// Post: Escriu la data implícita en el canal de sortida os  
+// Post: escribe la fecha implícita en el canal de salida os
 void escriure(ostream& os = std::cout) const;
 
 
-// Post: Modifica la data implícita amb la informació d/m/a llegida
-// des del canal d'entrada is si d/m/a és vàlida; dona un error altrament  
+// Post: modifica la fecha implícita con la información d/m/a leída
+// desde el canal de entrada is si d/m/a es válida; da un error
+// en caso contrario
 void llegir(istream& is = std::cin);
 
 private:
-int _d, _m, _a;   // dia, ms, any
+int _d, _m, _a;   // día, mes, año
   
-// Atribut de classe (constant) 
+// Atributo de clase (constante)
 static const std::vector<int> _dies_mes; 
     // const vector<int> Data::_dies_mes = {31, 28, 31, 30, 31, 30, 
     //                                      31, 31, 30, 31, 30, 31}; 
 
-// Mètodes de classe privat
+// Métodos de clase privados
 
-// Post: retorna el nombre de dies del mes m, 1 <= m <= 12,
-// en l'any a
+// Post: devuelve el número de días del mes m, 1 <= m <= 12, en el año a
 static int dies_mes(int m, int a);
 
-// Post: retorna cert si la data d/m/a és vàlida
-// N.B. aquesta funció podria ser una funció privada
-// i no un mètode (ordinari o de classe) doncs
-// no necessita accés a la representació de la classe
+// Post: devuelve cierto si la fecha d/m/a es válida
+// N.B. esta función podría ser una función privada
+// y no un método (ordinario o de clase), pues
+// no necesita acceso a la representación de la clase
 static bool es_valida(int d, int m, int a);
 };
 
-// Operadors d'I/O (externs a la classe)
-// Ús: Data d(3,12,2025); cout << d; Data d1, d2; cin >> d1 >> d2;
+// Operadores de E/S (externos a la clase)
+// Uso: Data d(3,12,2025); cout << d; Data d1, d2; cin >> d1 >> d2;
 ostream& operator<<(ostream& os, const Data& d); 
 istream& operator>>(istream& is, Data& d);       
 #endif

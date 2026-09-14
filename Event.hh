@@ -11,43 +11,44 @@ using std::ostream;
 
 class Event {
 public:
-// Constructores
+// Constructoras
 
-  // Post: Crea l'event amb descripcio buida, i dates d'inici 
-  // i fi = Data()
+  // Post: crea el evento con descripción vacía, y fechas de inicio
+  // y fin = Data()
   Event();
 
-  // Post: Crea l'event amb els parametres donats o dona error 
-  // si data_ini es posterior a data_final; dona un error 
-  // si data_ini > data_final 
+  // Post: crea el evento con los parámetros dados o da error
+  // si data_ini es posterior a data_final; da un error
+  // si data_ini > data_final
   Event(string descr, 
         const Data& data_ini, const Data& data_final);
   
-  // Consultores
+  // Consultoras
 string descripcio() const;
 Data data_inici() const;
 Data data_final() const;
 
-// Post: retorna cert ssi la data d està en el rang de dates de l'event implicit
+// Post: devuelve cierto sii la fecha d está en el rango de fechas
+// del evento implícito
 bool conte(const Data& d) const;
 
-// Operadors relacionals
-// Un event e1 = (s1, f1, d1) es menor que un event e2 = (s2, f2, d2), 
+// Operadores relacionales
+// Un evento e1 = (s1, f1, d1) es menor que un evento e2 = (s2, f2, d2),
 // (e1 < e2) si:
-// 1) les dates inicials compleixen s1 < s2, o  
-// 2) s1 == s2 i les dates finals compleixen f1 < f2, 
-// 3) s1 == s2, f1 == f2 i d1 < d2 en ordre lexicografic 
-// Altrament e1 *no* és menor que e2
+// 1) las fechas iniciales cumplen s1 < s2, o
+// 2) s1 == s2 y las fechas finales cumplen f1 < f2,
+// 3) s1 == s2, f1 == f2 y d1 < d2 en orden lexicográfico
+// En caso contrario e1 *no* es menor que e2
 
-// Post: retornen cert ssi l'event implícit és menor, major, igual o
-// diferent a l'event e2, respectivament
+// Post: devuelven cierto sii el evento implícito es menor, mayor,
+// igual o diferente al evento e2, respectivamente
 bool es_menor(const Event& e2) const;
 bool es_major(const Event& e2) const;
 bool igual(const Event& e2) const;
 bool diferent(const Event& e2) const;
 
 
-// I/O
+// E/S
 void escriure(ostream& os = std::cout) const;
 void llegir(istream& is = std::cin);
 
