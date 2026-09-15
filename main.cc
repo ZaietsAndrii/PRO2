@@ -52,12 +52,34 @@ bool eventos_solapan(const Event& e1, const Event& e2) {
 
 void escribir_eventos_con_fecha(const Calendari& C, const Data& d) {
     vector<Calendari::EventID> ids;
-    string desc;
     C.en_aquesta_data(d, ids);
     for (long unsigned int i = 0; i < ids.size(); i++)
     {
         Event e = C.consulta_event(ids[i]);
         cout << e << endl;
+    }
+    
+}
+
+// Ejercicio 4
+//
+// Pre: d1 <= d2
+// Post: escribe en orden creciente todas las fechas entre d1 y d2 (ambas
+// incluidas) que no tienen ningún evento ni en c1 ni en c2, una por línea
+// ES: escribir_fechas_libres  |  EN: print_free_dates
+// TODO
+void escribir_fechas_libres(const Calendari& C1, const Calendari& C2, const Data& d1, const Data& d2) {
+    Data d = d1;
+    while (d.es_anterior_o_igual(d2))
+    {
+        vector<Calendari::EventID> ids1;
+        vector<Calendari::EventID> ids2;
+        C1.en_aquesta_data(d, ids1);
+        C2.en_aquesta_data(d, ids2);
+
+        if(ids1.empty() && ids2.empty()) cout << d << endl;
+        d.incr();
+
     }
     
 }
@@ -105,6 +127,16 @@ int main() {
             cin >> n >> d;
             const Calendari& C = (n == 1 ? C1 : C2);
             escribir_eventos_con_fecha(C, d);
+        }
+
+        // ---------- Ejercicio 4 ----------
+        else if (op == "dates_lliures") {
+            int n1, n2;
+            Data d1, d2;
+            cin >> n1 >> n2 >> d1 >> d2;
+            const Calendari& A = (n1 == 1 ? C1 : C2);
+            const Calendari& B = (n2 == 1 ? C1 : C2);
+            escribir_fechas_libres(A, B, d1, d2);
         }
 
         // ---------- Comando desconocido ----------
