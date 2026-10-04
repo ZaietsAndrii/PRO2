@@ -1,0 +1,35 @@
+Escribe una secuencia de eventos, uno por linea, acabada con
+el evento END 1/1/1970 1/1/1970
+ls_ev 
+Q1: 07/09/2026 - 18/12/2026
+Concert_Piano: 14/09/2026 - 14/09/2026
+Voley: 15/09/2026 - 15/09/2026
+Excursio: 19/09/2026 - 20/09/2026
+Pont: 24/09/2026 - 26/09/2026
+Escapada: 25/09/2026 - 30/09/2026
+Conferencia: 14/10/2026 - 16/10/2026
+Voley: 15/10/2026 - 15/10/2026
+Halloween: 31/10/2026 - 31/10/2026
+elim_acabats 16/10/2026
+ls_ev 
+Q1: 07/09/2026 - 18/12/2026
+Conferencia: 14/10/2026 - 16/10/2026
+Halloween: 31/10/2026 - 31/10/2026
+ult_ev_acabar 
+Q1: 07/09/2026 - 18/12/2026
+num_ev 
+3
+af_ev Tots_Sants: 01/11/2026 - 01/11/2026
+af_ev Parcials: 29/10/2026 - 04/11/2026
+af_ev Conferencia: 09/11/2026 - 13/11/2026
+ls_ev 
+Q1: 07/09/2026 - 18/12/2026
+Conferencia: 14/10/2026 - 16/10/2026
+Parcials: 29/10/2026 - 04/11/2026
+Halloween: 31/10/2026 - 31/10/2026
+Tots_Sants: 01/11/2026 - 01/11/2026
+Conferencia: 09/11/2026 - 13/11/2026
+ev_descr Conferencia
+Conferencia: 14/10/2026 - 16/10/2026
+Conferencia: 09/11/2026 - 13/11/2026
+fin 

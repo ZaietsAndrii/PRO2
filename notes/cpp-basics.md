@@ -71,3 +71,17 @@ program1.exe: main.o Data.o Event.o Calendari.o
 |---|---|---|
 | `'x' was not declared in this scope` | compiler | missing `#include`, typo, missing `Class::` prefix inside a body |
 | `undefined reference to 'Data::f(...)'` | linker | declared in `.hh` but no body in any linked `.o` (forgot `Data::`, or forgot `Data.o` in the link command) |
+
+---
+
+## 3. `this` and `*this`
+
+- `this` = **pointer** to the implicit object; `*this` = **the object itself**.
+- `d1 <= d2` → `d1.operator<=(d2)`: inside, `*this` is `d1`, the parameter is `d2`.
+- `_d` is short for `this->_d` → no need for `this` to access members.
+
+| Use | Example |
+|---|---|
+| return the object itself | `return *this;` (with return type `Data&`) |
+| copy the current object | `Data old_value = *this;` |
+| use the object as an operand | `return (*this < f2) or (*this == f2);` |

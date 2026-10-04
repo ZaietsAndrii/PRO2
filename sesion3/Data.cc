@@ -23,7 +23,7 @@ bool es_bisiesto(int y) {
 
 // Mètodes de classe
 bool Data::en_any_traspas(const Data& d) {
-  // IMPLEMENTA
+  return es_bisiesto(d.any());
 }
 
 
@@ -50,18 +50,34 @@ Data::Data() : _d(1), _m(1), _a(1970) {} // <= amb llista d'inicialitzacions
 
 
 Data::Data(int d, int m, int a) {
-  // IMPLEMENTA 
+  if (!es_valida(d, m, a)) throw Error();
+  _d = d;
+  _m = m;
+  _a = a;
 }
 
 // Pre: d = D i n >= 0
 // Post: d = D + n dies
 void Data::afegir_dies(int n) {
-  // IMPLEMENTA 
+  while (n > 0){
+    incr();
+    n--;
+  }
+  
 }
 
 
 void Data::incr() {
-  // IMPLEMENTA
+  _d++;
+  if (!es_valida(_d, _m, _a)) {
+    _d = 1;
+    _m++;
+    if(!es_valida(_d, _m, _a)) {
+      _m = 1;
+      _a++;
+      if(!es_valida(_d, _m, _a)) throw Error();
+    }
+  }
 }
 
 Data& Data::operator++() {
@@ -85,7 +101,7 @@ int Data::mes() const { return _m; }
 int Data::any() const { return _a; }
 
 bool Data::operator<(const Data& f2) const {
-  // IMPLEMENTA 
+  return (_a < f2._a) || (_a == f2._a && _m < f2._m) || (_a == f2._a && _m == f2._m && _d < f2._d);
 }
 
 bool Data::operator<=(const Data& f2) const {
@@ -116,7 +132,14 @@ Data Data::operator+(int n) const {
 
 int Data::operator-(const Data& dini) const {
   if (*this < dini) throw Error();
-  // IMPLEMENTA
+  Data tmp = dini;
+  int i = 0;
+  while (*this > tmp)
+  {
+    tmp.incr();
+    i++;
+  }
+  return i;
 }
 
 void Data::escriure(ostream& os) const {
