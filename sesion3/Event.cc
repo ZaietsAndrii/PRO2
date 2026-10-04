@@ -63,15 +63,24 @@ void Event::llegir(istream& is) {
 }
 
 bool Event::conte(const Data& d) const {
- // IMPLEMENTA
+ return d >= _dini && d <= _dfin;
 }
 
 bool Event::solapa_amb(const Event& b) const {
- // IMPLEMENTA 
+      return conte(b._dini) || 
+    conte(b._dfin) || 
+    b.conte(_dini) || 
+    b.conte(_dfin);
 } 
 
 int Event::duracio() const {
-  // IMPLEMENTA
+  Data d = _dini;
+  int i = 0;
+  while (d <= _dfin){
+      d++;
+      i++;
+  }
+  return i;
 }
 
 ostream& operator<<(ostream& os, const Event& e) {
