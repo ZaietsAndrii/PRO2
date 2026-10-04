@@ -30,7 +30,17 @@ Calendari::EventID Calendari::eliminar_event(EventID id) {
 }
 
 void Calendari::eliminar_events_acabats(const Data& d) {
-    // IMPLEMENTA
+  int numToshrink = 0;
+  vector<bool> eventsToDelete(_nr_events);
+  for (int i = 0; i < _nr_events; i++)
+  {
+    if (_events[i].data_final() < d) { 
+      eventsToDelete[i] = true;
+      numToshrink++;
+    }
+  }
+  compacta_events(eventsToDelete);
+  _nr_events -= numToshrink;
 }
 
 
@@ -51,7 +61,17 @@ Calendari::EventID Calendari::ultim_event() const {
 }
 
 Calendari::EventID Calendari::ultim_event_en_acabar() const {
-   // IMPLEMENTA
+  if (es_buit()) return event_final();
+
+  std::pair<EventID, Data> eventEndsTheLatest = { 0, _events[0].data_final() };
+  for (int i = 1; i < _nr_events; i++)
+  {
+    if (_events[i].data_final() >= eventEndsTheLatest.second) {
+      eventEndsTheLatest.first = i;
+      eventEndsTheLatest.second = _events[i].data_final();
+    }
+  }
+  return eventEndsTheLatest.first;
 }
 
 
