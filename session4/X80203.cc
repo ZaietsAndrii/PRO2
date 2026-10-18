@@ -8,9 +8,7 @@ int main () {
     stack<int> stk;
     while (cin >> str)
     {
-        int x = 1, i = 1;
-        stk.push(x);
-        cout << '(' << x;
+        int x = 0, i = 0;
         while (i < str.size())
         {
             c = str[i];
