@@ -1,0 +1,75 @@
+<h1 id="fusió-de-llistes-ordenades">Fusió de llistes ordenades</h1>
+<p>Fes la funció següent, que fusiona dues llistes de fruites en
+<strong>ordre descendent</strong>. Les llistes poden contenir fruites
+amb noms repetits, possiblement amb preus diferents.</p>
+<pre><code>/**
+ * @brief Fusiona dues llistes ordenades preservant l&#39;ordre.
+ * 
+ * @param a Llista en ordre descendent (pot contenir noms repetits).
+ * @param b Llista en ordre descendent (pot contenir noms repetits).
+ * 
+ * @return Llista en ordre descendent amb els elements d&#39;a i b.
+ */
+list&lt;Fruit&gt; fusio_ordenada(const list&lt;Fruit&gt;&amp; a, const list&lt;Fruit&gt;&amp; b);</code></pre>
+<p>Una fruita va abans que una altra quan el seu preu és major, i si el
+preu és el mateix, quan el nom és lexicogràficament anterior. La
+comparació entre dues fruites la implementa ja el mètode
+<code>is_greater_than</code> que surt a continuació. La declaració
+sencera de la classe <code>Fruit</code> és la següent:</p>
+<pre><code>class Fruit {
+ public:
+       Fruit(string name, int price); // Construeix una fruita
+
+string name()  const; // retorna el nom
+   int price() const; // retorna el preu
+
+    // Determina si una fruita té un preu major o si amb el mateix 
+    // preu, el nom és anterior a `other`
+  bool is_greater_than(const Fruit&amp; other) const; 
+};    </code></pre>
+<h2 class="unnumbered" id="observació">Observació</h2>
+<p>Has d’implementar la funció <code>fusio_ordenada</code> en el fitxer
+<code>fusio.cc</code>, compilar (està preparat per poder compilar i
+debuggar amb VSCode), i finalment <strong>enviar només el fitxer
+<code>fusio.cc</code></strong>.</p>
+<p>Els fitxers públics (icona del gatet) contenen:</p>
+<table>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>main.cc</code></td>
+<td style="text-align: left;">el programa principal, amb la
+entrada/sortida feta</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>fruit.hh</code></td>
+<td style="text-align: left;">la classe <code>Fruit</code>, amb els
+mètodes esmentats</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Makefile</code></td>
+<td style="text-align: left;">per compilar amb <code>make</code>
+còmodament</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>.vscode</code></td>
+<td style="text-align: left;">carpeta per compilar i debuggar amb
+VSCode</td>
+</tr>
+</tbody>
+</table>
+<h2 class="unnumbered" id="entrada">Entrada</h2>
+<p>La funció rep dues llistes de fruites no modificables, ordenades
+descendentment. Les llistes poden contenir fruites amb noms repetits,
+possiblement amb preus diferents. (De la lectura de les llistes, que
+estan separades per una línia buida, ja se n’encarrega el programa
+principal.)</p>
+<h2 class="unnumbered" id="sortida">Sortida</h2>
+<p>La funció retorna la llista resultant de fusionar les dues llistes
+preservant l’ordre original. (De l’escriptura de la llista resultant
+també se n’encarrega el programa principal.)</p>
+<h2 class="unnumbered" id="informació-del-problema">Informació del
+problema</h2>
+<p><span>Autoria:</span> Pau Fernández</p>
+<p><span>Generació:</span> 2026-02-25T09:47:27.656Z</p>
+<p>© <em>Jutge.org</em>, 2006–2026.<br />
+<a href="https://jutge.org">https://jutge.org</a></p>

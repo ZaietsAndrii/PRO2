@@ -1,0 +1,71 @@
+<h1 id="intersecció-de-llistes-ordenades">Intersecció de llistes
+ordenades</h1>
+<p>Fes la funció següent, que calcula la intersecció de dues llistes de
+persones en <strong>ordre ascendent</strong> de DNI:</p>
+<pre><code>/**
+ * @brief Calcula la intersecció de dues llistes ordenades.
+ * 
+ * @param a Llista en ordre ascendent de DNI.
+ * @param b Llista en ordre ascendent de DNI.
+ * 
+ * @return Llista en ordre ascendent de DNI amb les persones comunes d&#39;a i b.
+ */
+list&lt;Persona&gt; interseccio_ordenada(const list&lt;Persona&gt;&amp; a, const list&lt;Persona&gt;&amp; b);</code></pre>
+<p>La intersecció conté les persones que apareixen a les dues llistes
+alhora. Dues persones es consideren iguals si tenen el mateix DNI.</p>
+<p>Les llistes estan ordenades ascendentment per DNI (comparació
+lexicogràfica de strings). La declaració de la classe
+<code>Persona</code> és la següent:</p>
+<pre><code>class Persona {
+ public:
+    Persona(string dni, string nom); // Construeix una persona
+    string dni() const; // retorna el DNI
+    string nom() const; // retorna el nom
+};    </code></pre>
+<h2 class="unnumbered" id="observació">Observació</h2>
+<p>Has d’implementar la funció <code>interseccio_ordenada</code> en el
+fitxer <code>interseccio.cc</code>, compilar (està preparat per poder
+compilar i debuggar amb VSCode), i finalment <strong>enviar només el
+fitxer <code>interseccio.cc</code></strong>.</p>
+<p>Cal que la funció sigui eficient i que no visiti elements de forma
+innecessària.</p>
+<p>Els fitxers públics (icona del gatet) contenen:</p>
+<table>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>main.cc</code></td>
+<td style="text-align: left;">el programa principal, amb la
+entrada/sortida feta</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>persona.hh</code></td>
+<td style="text-align: left;">la classe <code>Persona</code>, amb els
+mètodes esmentats</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Makefile</code></td>
+<td style="text-align: left;">per compilar amb <code>make</code>
+còmodament</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>.vscode</code></td>
+<td style="text-align: left;">carpeta per compilar i debuggar amb
+VSCode</td>
+</tr>
+</tbody>
+</table>
+<h2 class="unnumbered" id="entrada">Entrada</h2>
+<p>La funció rep dues llistes de persones no modificables, ordenades
+ascendentment per DNI. (De la lectura de les llistes, que estan
+separades per una línia buida, ja se n’encarrega el programa
+principal.)</p>
+<h2 class="unnumbered" id="sortida">Sortida</h2>
+<p>La funció retorna la llista amb les persones comunes de les dues
+llistes, preservant l’ordre ascendent original. (De l’escriptura de la
+llista resultant també se n’encarrega el programa principal.)</p>
+<h2 class="unnumbered" id="informació-del-problema">Informació del
+problema</h2>
+<p><span>Autoria:</span> Pau Fernández</p>
+<p><span>Generació:</span> 2026-02-25T09:47:35.302Z</p>
+<p>© <em>Jutge.org</em>, 2006–2026.<br />
+<a href="https://jutge.org">https://jutge.org</a></p>

@@ -1,0 +1,49 @@
+<h1 id="ordenación-por-selección-con-iteradores">Ordenación por
+Selección con Iteradores</h1>
+<p>El algoritmo de <strong>ordenación por selección</strong> consiste
+en, de forma iterativa, encontrar el elemento mínimo de la parte no
+ordenada y colocarlo al principio de esa parte. Concretamente:</p>
+<ol>
+<li><p>Se busca el elemento mínimo del rango <code>[begin, end)</code> y
+se intercambia con el elemento apuntado por <code>begin</code>.</p></li>
+<li><p>Seguidamente, se busca el mínimo del rango que va desde el
+siguiente a <code>begin</code> hasta <code>end</code>, y se intercambia
+con el segundo elemento.</p></li>
+<li><p>Se repite hasta que queda un solo elemento por procesar.</p></li>
+</ol>
+<p>Escribe una función con la cabecera</p>
+<pre><code>/**
+ * @brief Ordena un rango de una lista usando selección.
+ *
+ * @param begin Iterador al principio del rango.
+ * @param end Iterador al final del rango (no incluido).
+ * @pre begin y end delimitan un rango válido de una lista.
+ * @post El rango [begin, end) queda ordenado ascendentemente.
+ */
+void ordenacio_seleccio(list&lt;int&gt;::iterator begin,
+                        list&lt;int&gt;::iterator end);</code></pre>
+<p>que ordene el rango <code>[begin, end)</code> de una lista de enteros
+usando el algoritmo de ordenación por selección.</p>
+<p>Por ejemplo, si la lista contiene <code>5 3 1 4 2</code>, después de
+llamar a la función la lista debe contener <code>1 2 3 4 5</code>.</p>
+<h2 class="unnumbered" id="entrada">Entrada</h2>
+<p>La entrada consiste en una secuencia de enteros separados por
+espacios, que se lee hasta el final de la entrada.</p>
+<h2 class="unnumbered" id="salida">Salida</h2>
+<p>La salida es una línea con los elementos de la lista ordenada
+ascendentemente, separados por espacios.</p>
+<h2 class="unnumbered" id="observación">Observación</h2>
+<p>En los ficheros públicos (icono del gatito) encontrarás:
+<code>main.cc</code> (el programa principal, con la entrada/salida
+hecha), <code>ordenacio.cc</code> (donde debes implementar la función) y
+un <code>Makefile</code>.</p>
+<p>Debes implementar <code>ordenacio_seleccio</code> en el fichero
+<code>ordenacio.cc</code> y enviar <strong>únicamente</strong> ese
+fichero.</p>
+<h2 class="unnumbered" id="información-del-problema">Información del
+problema</h2>
+<p><span>Autoría:</span> Unknown<br />
+<span>Traducción:</span> Pau Fernández</p>
+<p><span>Generación:</span> 2026-02-25T09:47:18.017Z</p>
+<p>© <em>Jutge.org</em>, 2006–2026.<br />
+<a href="https://jutge.org">https://jutge.org</a></p>

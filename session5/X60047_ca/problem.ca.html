@@ -1,0 +1,67 @@
+<h1 id="punt-mig-duna-llista">Punt mig d’una llista</h1>
+<p>Escriviu un programa que simuli el manteniment d’una llista d’enters,
+a base de llegir instruccions que la van actualitzant, i instruccions
+que la van consultant. La llista d’enters se suposa inicialment buida, i
+les instruccions son dels següents tipus: afegir elements al principi o
+final de la llista, treure elements del principi o final de la llista, o
+consultar el valor que hi hagi exactament en el punt mig de la llista.
+En cas que la llista tingui mida parell, no hi ha punt mig i s’escriurà
+<span><code>error</code></span> quan es demani consultar el punt
+mig.</p>
+<p><span><strong>És obligatori utilitzar només el constructor de tipus
+<span><code>list</code></span></strong></span> com a mecanisme
+d’emmagatzemament massiu de dades. En particular, no es pot usar ni
+<span><code>vector</code></span>, ni <span><code>stack</code></span>, ni
+<span><code>queue</code></span>. Podeu declarar tants
+<span><code>list</code></span> com volgueu i del tipus que volgueu (que
+no sigui cap altre mecanisme d’emmagatzemament massiu), i podeu usar
+iteradors sobre llistes.</p>
+<h2 class="unnumbered" id="entrada">Entrada</h2>
+<p>La entrada consisteix en un nombre arbitrari de linies, cadascuna amb
+una instrucció. Les instruccions poden ser de la següent forma:</p>
+<pre><code>push_front x
+push_back x
+pop_front
+pop_back
+get_mid_value</code></pre>
+<h2 class="unnumbered" id="sortida">Sortida</h2>
+<p>Les instruccions <span><code>pop_front</code></span> i
+<span><code>pop_back</code></span> poden escriure
+<span><code>error</code></span> a la sortida, i la instrucció
+<span><code>get_mid_value</code></span> pot escriure
+<span><code>error</code></span> o un valor a la sortida. Se sobreentén
+que la llista que simulem està inicialment buida, i que l’efecte de cada
+instrucció és el següent:</p>
+<ul>
+<li><p><span><code>push_front x</code></span> afegeix l’enter
+<span><code>x</code></span> al principi de la llista.</p></li>
+<li><p><span><code>push_back x</code></span> afegeix l’enter
+<span><code>x</code></span> al final de la llista.</p></li>
+<li><p><span><code>pop_front</code></span> elimina l’element que es
+troba al principi de la llista. Si la llista és buida ha d’escriure
+<span><code>error</code></span> i salt de linia.</p></li>
+<li><p><span><code>pop_back</code></span> elimina l’element que es troba
+al final de la llista. Si la llista és buida ha d’escriure
+<span><code>error</code></span> i salt de linia.</p></li>
+<li><p><span><code>get_mid_value</code></span> escriu l’element que es
+troba just enmig de la llista si aquesta té mida senar, i escriu
+<span><code>error</code></span> si la llista té mida parell. També
+escriu un salt de linia. Per tant, la sortida tindrà tantes linies com
+instruccions <span><code>get_mid_value</code></span> hi hagi més totes
+aquelles altres que hagin produït
+<span><code>error</code></span>.</p></li>
+</ul>
+<h2 class="unnumbered" id="observació">Observació</h2>
+<p>Per tal de superar els jocs de proves públics podeu fer una
+implementació senzilla a on el càlcul de
+<span><code>get_mid_value</code></span> tingui cost lineal. De fet, us
+recomanem que no us lieu i seguiu aquest enfoc.</p>
+<p>Però els jocs de proves privats són grans. Per tal d’aconseguir
+superar-los tots i obtenir així la màxima nota, convindrà trobar un
+enfoc més eficient.</p>
+<h2 class="unnumbered" id="informació-del-problema">Informació del
+problema</h2>
+<p><span>Autoria:</span> PRO1</p>
+<p><span>Generació:</span> 2026-01-25T17:13:04.254Z</p>
+<p>© <em>Jutge.org</em>, 2006–2026.<br />
+<a href="https://jutge.org">https://jutge.org</a></p>
