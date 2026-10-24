@@ -1,0 +1,42 @@
+preparar_dron 5 hospital
+imprimir_centro_log
+imprimir_dron
+cargar_dron
+imprimir_centro_log
+imprimir_dron
+almacenar_paquete 2 hospital
+cargar_dron
+imprimir_centro_log
+imprimir_dron
+almacenar_paquete 2 hospital
+almacenar_paquete 3 hospital
+imprimir_centro_log
+cargar_dron
+imprimir_centro_log
+imprimir_dron
+entregar
+imprimir_centro_log
+preparar_dron 10 hospital
+almacenar_paquete 2 hospital
+almacenar_paquete 3 hospital
+almacenar_paquete 3 hospital
+imprimir_centro_log
+imprimir_dron
+cargar_dron
+imprimir_centro_log
+imprimir_dron
+entregar
+imprimir_centro_log
+imprimir_dron
+preparar_dron 9 refugio
+almacenar_paquete 3 refugio
+cargar_paquete 3 refugio
+almacenar_paquete 3 hospital
+almacenar_paquete 3 refugio
+cargar_dron
+imprimir_centro_log
+imprimir_dron
+entregar
+imprimir_centro_log
+imprimir_dron
+fin

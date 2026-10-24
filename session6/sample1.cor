@@ -1,0 +1,64 @@
+Dron no preparado
+
+Centro logistico
+hospital: 
+refugio: 
+
+Centro logistico
+hospital: (1 hospital) (2 hospital) (2 hospital)
+refugio: (1 refugio)
+
+Dron preparado
+destino: hospital
+peso: 4
+peso maximo: 6
+paquetes: (4 hospital)
+
+Se carga el dron
+
+Dron preparado
+destino: hospital
+peso: 5
+peso maximo: 6
+paquetes: (4 hospital) (1 hospital)
+
+Centro logistico
+hospital: (2 hospital) (2 hospital)
+refugio: (1 refugio)
+
+Se hace la entrega
+
+Dron no preparado
+
+Dron preparado
+destino: refugio
+peso: 0
+peso maximo: 4
+paquetes:
+
+Dron preparado
+destino: refugio
+peso: 1
+peso maximo: 4
+paquetes: (1 refugio)
+
+Centro logistico
+hospital: (2 hospital) (2 hospital) (2 hospital) (3 hospital)
+refugio: (1 refugio) (2 refugio)
+
+Se carga el dron
+
+Dron preparado
+destino: refugio
+peso: 4
+peso maximo: 4
+paquetes: (1 refugio) (1 refugio) (2 refugio)
+
+Centro logistico
+hospital: (2 hospital) (2 hospital) (2 hospital) (3 hospital)
+refugio: 
+
+Se hace la entrega
+
+Dron no preparado
+
