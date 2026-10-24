@@ -1,0 +1,40 @@
+<h1 id="ok-cupid">Ok Cupid</h1>
+<p>El sistema <em>online</em> “<code>okcupid.com</code>” de citas a
+ciegas tiene una base de datos donde cada persona registrada tiene
+asociado un número entero
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>.
+Este número cumple
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><msup><mn>10</mn><mn>6</mn></msup><mo>≤</mo><mi>t</mi><mo>≤</mo><msup><mn>10</mn><mn>6</mn></msup></mrow><annotation encoding="application/x-tex">-10^6 \leq t \leq 10^6</annotation></semantics></math>
+i permite clasificar a la persona a grandes rasgos. El número de cada
+persona está diseñado de tal manera que cuando dos personas son
+compatibles la suma de sus números
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+es 0.</p>
+<p>Haz un programa que lea los datos de los usuarios de
+<code>okcupid.com</code> y genere una lista de las personas compatibles
+con cada usuario.</p>
+<h2 class="unnumbered" id="entrada">Entrada</h2>
+<p>Una secuencia de parejas nombre-número, posiblemente vacía. El nombre
+esun solo <code>string</code> (el nombre de usuario, que contiene letras
+y dígitos) y el número es el entero
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+asociado.</p>
+<h2 class="unnumbered" id="salida">Salida</h2>
+<p>La salida consiste un una línea para cada usuario, por orden
+alfabético. La línea para el usuario
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+comienza con su nombre y sigue con una secuencia de los nombre de los
+usuarios compatibles con
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>.
+Está claro que entre los usuarios compatibles con
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+no puede estar
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+mismo. Además, entre cada pareja de nombres solo hay un espacio.</p>
+<h2 class="unnumbered" id="información-del-problema">Información del
+problema</h2>
+<p><span>Autoría:</span> Unknown<br />
+<span>Traducción:</span> Pau Fernández</p>
+<p><span>Generación:</span> 2026-03-18T09:42:10.438Z</p>
+<p>© <em>Jutge.org</em>, 2006–2026.<br />
+<a href="https://jutge.org">https://jutge.org</a></p>
