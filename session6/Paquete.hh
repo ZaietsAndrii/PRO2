@@ -14,9 +14,8 @@ using namespace std;
 /** @class Paquete
     @brief Representa un paquete pendiente de entrega.
 
-    Un paquete tiene un peso natural y un destino. En este ejemplo usamos
-    destino == "hospital", que corresponde a medicamentos, y
-    destino == "refugio", que corresponde a alimentos.
+    Un paquete tiene un peso natural y un destino, identificado por su nombre
+    (por ejemplo "hospital", "refugio", "school"...).
 */
 class Paquete {
 private:

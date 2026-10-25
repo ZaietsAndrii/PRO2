@@ -17,11 +17,15 @@
 /** @class CentroLogistico
     @brief Representa un centro logístico con paquetes pendientes de entrega.
 
-    El centro logístico clasifica los paquetes en dos colas, según su destino:
-    hospital y refugio. En cada cola, los paquetes se gestionan por orden de llegada.
+    El centro logístico clasifica los paquetes en una cola por destino. Puede haber
+    cualquier número de destinos, identificados por su nombre. En cada cola, los
+    paquetes se gestionan por orden de llegada.
 */
 class CentroLogistico {
 private:
+    /** @brief Cola de paquetes pendientes de cada destino. Un destino aparece en
+        cuanto se ha almacenado algún paquete para él, aunque su cola quede vacía.
+    */
     std::map<string, queue<Paquete>> destinationToQueue;
 
     /** @brief Completa un dron a partir de una cola concreta.
@@ -46,20 +50,24 @@ public:
 
     /** @brief Añade un paquete al centro logístico.
         \pre Cierto.
-        \post p queda añadido al final de la cola correspondiente a su destino.
+        \post p queda añadido al final de la cola correspondiente a su destino; si
+              no había ninguna cola para ese destino, se crea.
     */
     void anadir_paquete(const Paquete& p);
 
     /** @brief Completa la carga de un dron.
         \pre d está preparado.
         \post Se ha completado d con paquetes de su destino, extraídos del centro
-              logístico por orden de llegada, sin superar su peso máximo.
+              logístico por orden de llegada, sin superar su peso máximo; la carga
+              se detiene en el primer paquete que no cabe. Si el centro no tiene
+              ninguna cola para el destino de d, ni d ni el centro cambian.
     */
     void completar_dron(Dron& d);
 
     /** @brief Escritura del centro logístico.
         \pre Cierto.
-        \post Se ha escrito el contenido del centro logístico.
+        \post Se ha escrito el contenido del centro logístico: para cada destino,
+              en orden alfabético, sus paquetes pendientes por orden de llegada.
     */
     void escribir() const;
 };
