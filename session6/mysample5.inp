@@ -1,0 +1,21 @@
+almacenar_paquete 3 school
+almacenar_paquete 5 military
+almacenar_paquete 2 home
+almacenar_paquete 1 military
+almacenar_paquete 4 school
+almacenar_paquete 2 hospital
+almacenar_paquete 6 military
+imprimir_centro_log
+preparar_dron 7 military
+cargar_dron
+imprimir_dron
+imprimir_centro_log
+entregar
+preparar_dron 8 school
+cargar_paquete 1 school
+cargar_dron
+imprimir_dron
+imprimir_centro_log
+entregar
+imprimir_dron
+fin

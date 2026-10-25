@@ -1,0 +1,16 @@
+imprimir_centro_log
+preparar_dron 5 home
+cargar_dron
+imprimir_dron
+imprimir_centro_log
+entregar
+almacenar_paquete 4 refugio
+almacenar_paquete 6 home
+almacenar_paquete 1 home
+imprimir_centro_log
+preparar_dron 5 home
+cargar_dron
+imprimir_dron
+imprimir_centro_log
+entregar
+fin

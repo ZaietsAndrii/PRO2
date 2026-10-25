@@ -1,0 +1,40 @@
+Centro logistico
+home: (2 home)
+hospital: (2 hospital)
+military: (5 military) (1 military) (6 military)
+school: (3 school) (4 school)
+
+Se carga el dron
+
+Dron preparado
+destino: military
+peso: 6
+peso maximo: 7
+paquetes: (5 military) (1 military)
+
+Centro logistico
+home: (2 home)
+hospital: (2 hospital)
+military: (6 military)
+school: (3 school) (4 school)
+
+Se hace la entrega
+
+Se carga el dron
+
+Dron preparado
+destino: school
+peso: 8
+peso maximo: 8
+paquetes: (1 school) (3 school) (4 school)
+
+Centro logistico
+home: (2 home)
+hospital: (2 hospital)
+military: (6 military)
+school: 
+
+Se hace la entrega
+
+Dron no preparado
+

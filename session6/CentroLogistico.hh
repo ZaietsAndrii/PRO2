@@ -11,6 +11,7 @@
 #ifndef NO_DIAGRAM
 #include <queue>
 #include <iostream>
+#include <map>
 #endif
 
 /** @class CentroLogistico
@@ -21,8 +22,7 @@
 */
 class CentroLogistico {
 private:
-    std::queue<Paquete> hospital;
-    std::queue<Paquete> refugio;
+    std::map<string, queue<Paquete>> destinationToQueue;
 
     /** @brief Completa un dron a partir de una cola concreta.
         \pre d está preparado y todos los paquetes de cola tienen el destino de d.

@@ -5,6 +5,28 @@
 
 using namespace std;
 
+/*
+Exercise 5
+void CentroLogistico::completar_dron_cola(queue<Paquete>& cola, Dron& d) {
+    queue<Paquete> colaRestante;
+    while (!cola.empty() && d.consultar_peso_actual() < d.consultar_peso_maximo())
+    {
+        if (d.cabe_paquete(cola.front())) d.anadir_paquete(cola.front());
+        else colaRestante.push(cola.front());
+        cola.pop();
+    }
+
+    if (!colaRestante.empty()) {
+        while (!cola.empty())
+        {
+            colaRestante.push(cola.front());
+            cola.pop();
+        }
+        cola = colaRestante;
+    }
+}
+*/
+
 void CentroLogistico::completar_dron_cola(queue<Paquete>& cola, Dron& d) {
     while (!cola.empty() && d.cabe_paquete(cola.front()))
     {
@@ -24,21 +46,14 @@ void CentroLogistico::escribir_cola_paquete(queue<Paquete> cola) {
 CentroLogistico::CentroLogistico() {}
 
 void CentroLogistico::anadir_paquete(const Paquete& p) {
-    if (p.consultar_destino() == "hospital") {
-        hospital.push(p);
-    }
-    else if (p.consultar_destino() == "refugio") {
-        refugio.push(p);
-    }
+    destinationToQueue[p.consultar_destino()].push(p);
 }
 
 void CentroLogistico::completar_dron(Dron& d) {
     cout << "Se carga el dron" << endl << endl;
-    if (d.consultar_destino_mision() == "hospital") {
-        completar_dron_cola(hospital, d);
-    }
-    else if (d.consultar_destino_mision() == "refugio") {
-        completar_dron_cola(refugio, d);
+    map<string, queue<Paquete>>::iterator it = destinationToQueue.find(d.consultar_destino_mision());
+    if (it != destinationToQueue.end()) {
+        completar_dron_cola(it->second, d);
     }
 }
 
@@ -48,12 +63,14 @@ refugio: (1 refugio)*/
 void CentroLogistico::escribir() const {
     cout << "Centro logistico" << endl;
     
-    cout << "hospital: ";
-    escribir_cola_paquete(hospital);
+    map<string, queue<Paquete>>::const_iterator it = destinationToQueue.begin();
+    while (it != destinationToQueue.end())
+    {
+        cout << it->first << ": ";
+        escribir_cola_paquete(it->second);
+        cout << endl;
+        ++it;
+    }
     cout << endl;
-
-    cout << "refugio: ";
-    escribir_cola_paquete(refugio);
-    cout << endl << endl;
 }
 
