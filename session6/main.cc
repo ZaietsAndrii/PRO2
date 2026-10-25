@@ -20,22 +20,30 @@ int main() {
             d.preparar(peso_maximo, destino);
         }
         else if (opcion == "cargar_paquete") {
-            // tu código
+            int load;
+            string destination;
+            cin >> load >> destination;
+            Paquete package(load, destination);
+            d.anadir_paquete(package);
         }
         else if (opcion == "almacenar_paquete") {
-            // tu código
+            int load;
+            string destination;
+            cin >> load >> destination;
+            Paquete package(load, destination);
+            c.anadir_paquete(package);
         }
         else if (opcion == "cargar_dron") {
-            // tu código
+            c.completar_dron(d);
         }
         else if (opcion == "entregar") {
-            // tu código
+            d.realizar_entrega();
         }
         else if (opcion == "imprimir_centro_log") {
-            // tu código
+            c.escribir();
         }
         else if (opcion == "imprimir_dron") {
-            // tu código
+            d.escribir();
         }
 
         cin >> opcion;

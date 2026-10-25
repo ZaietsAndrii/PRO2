@@ -9,6 +9,15 @@ main.exe: main.o Paquete.o Dron.o CentroLogistico.o
 main.o: main.cc Paquete.hh Dron.hh CentroLogistico.hh
 	$(CXX) $(OPCIONS) -c main.cc
 
+Paquete.o: Paquete.cc
+	$(CXX) $(OPCIONS) -c Paquete.cc
+
+Dron.o: Dron.cc Paquete.hh
+	$(CXX) $(OPCIONS) -c Dron.cc
+
+CentroLogistico.o: CentroLogistico.cc Paquete.hh Dron.hh
+	$(CXX) $(OPCIONS) -c CentroLogistico.cc
+
 clean:
 	rm -f *.o *.exe
 

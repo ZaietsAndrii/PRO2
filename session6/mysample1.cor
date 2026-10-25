@@ -1,0 +1,32 @@
+Centro logistico
+hospital: (2 hospital) (3 hospital) (10 hospital) (1 hospital) (1 hospital)
+refugio: 
+
+Se carga el dron
+
+Dron preparado
+destino: hospital
+peso: 5
+peso maximo: 6
+paquetes: (2 hospital) (3 hospital)
+
+Centro logistico
+hospital: (10 hospital) (1 hospital) (1 hospital)
+refugio: 
+
+Se hace la entrega
+
+Se carga el dron
+
+Dron preparado
+destino: hospital
+peso: 0
+peso maximo: 6
+paquetes:
+
+Centro logistico
+hospital: (10 hospital) (1 hospital) (1 hospital)
+refugio: 
+
+Se hace la entrega
+
