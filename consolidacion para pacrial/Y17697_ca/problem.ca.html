@@ -1,0 +1,56 @@
+<h1 id="esborra-parelles-amb-un-zero-saltant-ne-algunes">Esborra
+parelles amb un zero saltant-ne algunes</h1>
+<p>Implementa la següent funció:</p>
+<pre><code>/**
+ * @brief Esborra parelles d&#39;una llista que tinguin un 0 al camp 
+ *        `second`, saltant-ne `skip`
+ *
+ * `skip` és el nombre de parelles que, tenint un zero en el camp 
+ * `second`, NO s&#39;han d&#39;esborrar de la llista, comptant des del 
+ * principi. `skip` pot ser més gran que les parelles que tenen 0 
+ * al camp `second`.
+ *
+ * @param  L     La llista de parelles
+ * @param  skip  El nombre de parelles a saltar
+ *
+ * @pre   `skip` &gt;= 0
+ */
+void remove_zeros_skipping(list&lt;pair&lt;string, int&gt;&gt;&amp; L, int skip);</code></pre>
+<h2 class="unnumbered" id="entrada">Entrada</h2>
+<p>L’entrada són una sèrie de casos, a on cada cas té dues línies. La
+primera conté una llista de parelles d’un nom i un enter. La segona té
+el valor del paràmetre <code>skip</code>. (La lectura ja la fa el
+programa principal proporcionat.)</p>
+<h2 class="unnumbered" id="sortida">Sortida</h2>
+<p>La sortida són una sèrie de línies, a on cada línia té la llista de
+parelles resultant, després de cridar la funció
+<code>remove_zeros_skipping</code>. (De la sortida també se n’encarrega
+el programa principal.)</p>
+<h2 class="unnumbered" id="observació">Observació</h2>
+<p>Els fitxers públics (icona del gatet) contenen:</p>
+<table>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>main.cc</code></td>
+<td style="text-align: left;">el programa principal</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Makefile</code></td>
+<td style="text-align: left;">per compilar amb <code>make</code>
+còmodament</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>.vscode</code></td>
+<td style="text-align: left;">per poder debuggar amb F5</td>
+</tr>
+</tbody>
+</table>
+<p>Cal implementar <code>remove_zeros_skipping</code> en un
+<strong>fitxer <code>.cc</code> nou</strong> i enviar <strong>només
+aquest fitxer amb la funció</strong>.</p>
+<h2 class="unnumbered" id="informació-del-problema">Informació del
+problema</h2>
+<p><span>Autoria:</span> Pau Fernández</p>
+<p><span>Generació:</span> 2026-01-25T21:38:04.334Z</p>
+<p>© <em>Jutge.org</em>, 2006–2026.<br />
+<a href="https://jutge.org">https://jutge.org</a></p>

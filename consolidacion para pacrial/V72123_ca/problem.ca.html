@@ -1,0 +1,79 @@
+<h1 id="unió-de-llistes-ordenades">Unió de llistes ordenades</h1>
+<p>En aquest problema farem servir la classe <code>Person</code>, amb la
+següent declaració:</p>
+<pre><code>class Person {
+ public:
+       Person(int id, string name); // Construeix una persona
+
+   int id() const;    // retorna l&#39;id
+string name() const;  // retorna el nom
+
+    // Funcions de comparació entre persones (només fan servir l&#39;ID)
+  bool is_equal_to(const Person&amp; other) const; 
+  bool is_less_than(const Person&amp; other) const;
+};    </code></pre>
+<p>Per definició, no hi ha dues persones amb nom diferent i el mateix
+<code>id</code>, i les dues funcions de comparació fan servir només
+l’<code>id</code> per comparar.</p>
+<p>Implementa la funció <code>unio_ordenada</code>, que uneix dues
+llistes de persones en <strong>ordre ascendent</strong> per l’ID. La
+mateixa persona pot aparèixer a les dues llistes (tot i que no hi ha
+repetits en cap d’elles) i la llista final només n’ha de tenir una
+còpia.</p>
+<pre><code>/**
+ * @brief Uneix dues llistes ordenades preservant l&#39;ordre.
+ *
+ * Si hi ha persones que apareixen a les dues llistes, només 
+ * han d&#39;aparèixer un cop al resultat. Per definició no hi ha
+ * dues persones amb el mateix `id` i noms diferents.
+ *
+ * @param a Llista ordenada de persones.
+ * @param b Llista ordenada de persones.
+ *
+ * @return Llista ordenada amb els elements d&#39;a i b sense
+ *         repetits.
+ */
+list&lt;Person&gt; unio_ordenada(const list&lt;Person&gt;&amp; a, const list&lt;Person&gt;&amp; b);</code></pre>
+<h2 class="unnumbered" id="observació">Observació</h2>
+<p>Els fitxers públics (icona del gatet) contenen:</p>
+<table>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>main.cc</code></td>
+<td style="text-align: left;">el programa principal, amb la
+entrada/sortida feta</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>person.hh</code></td>
+<td style="text-align: left;">la classe <code>Person</code>, amb els
+mètodes esmentats</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Makefile</code></td>
+<td style="text-align: left;">per compilar amb <code>make</code>
+còmodament</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>.vscode</code></td>
+<td style="text-align: left;">carpeta per compilar i debuggar amb
+VSCode</td>
+</tr>
+</tbody>
+</table>
+<p>Cal implementar <code>unio_ordenada</code> en un <strong>fitxer
+<code>.cc</code> nou</strong>, compilar, i finalment <strong>enviar
+només el fitxer amb la funció</strong>.</p>
+<h2 class="unnumbered" id="entrada">Entrada</h2>
+<p>L’entrada són dues llistes de persones separades per una línia buida.
+(De la lectura de les llistes ja se n’encarrega el programa
+principal.)</p>
+<h2 class="unnumbered" id="sortida">Sortida</h2>
+<p>La sortida és la llista de persones resultants, una per línia i amb
+ID i nom separats per un espai. (De l’escriptura de la llista resultant
+també se n’encarrega el programa principal.)</p>
+<h2 class="unnumbered" id="informació-del-problema">Informació del
+problema</h2>
+<p><span>Autoria:</span> Pau Fernández</p>
+<p><span>Generació:</span> 2026-03-24T11:37:00.493Z</p>
+<p>© <em>Jutge.org</em>, 2006–2026.<br />
+<a href="https://jutge.org">https://jutge.org</a></p>

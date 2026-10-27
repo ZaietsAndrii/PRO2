@@ -1,0 +1,88 @@
+<h1 id="arbre-amb-postordre">Arbre amb postordre</h1>
+<p><span><strong>Nota:</strong></span> En aquest exercici, les entrades
+contenen àrbres binaris d’enters. Els valors dels nodes d’aquests àrbres
+d’entrada no importen, nomès importa l’estructura dels àrbres. Per
+facilitar la llegibilitat dels exemples, totes les entrades seran àrbres
+amb nomès 0’s als nodes, cosa que, com hem comentat, no és
+rellevant.</p>
+<p><span><strong>Preliminars:</strong></span> Recordeu que el recorregut
+en postordre d’un arbre és la llista dels nodes de l’arbre ordenada com
+segueix: en primer lloc, el recorregut en postordre del fill esquerra de
+l’arbre, després el recorregut en postordre del fill dret de l’arbre, i
+finalment l’arrel de l’arbre. En altres paraules:</p>
+<ul>
+<li><p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mi>o</mi><mi>s</mi><mi>t</mi><mi>o</mi><mi>r</mi><mi>d</mi><mi>r</mi><mi>e</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>t</mi><mn>1</mn></msub><mo>,</mo><msub><mi>t</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mspace width="0.278em"></mspace><mo>=</mo><mspace width="0.278em"></mspace><mi>P</mi><mi>o</mi><mi>s</mi><mi>t</mi><mi>o</mi><mi>r</mi><mi>d</mi><mi>r</mi><mi>e</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>t</mi><mn>1</mn></msub><mo stretchy="false" form="postfix">)</mo><mspace width="0.278em"></mspace><mo>⋅</mo><mrow></mrow><mspace width="0.278em"></mspace><mi>P</mi><mi>o</mi><mi>s</mi><mi>t</mi><mi>o</mi><mi>r</mi><mi>d</mi><mi>r</mi><mi>e</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>t</mi><mn>2</mn></msub><mo stretchy="false" form="postfix">)</mo><mspace width="0.278em"></mspace><mo>⋅</mo><mrow></mrow><mspace width="0.278em"></mspace><mi>x</mi></mrow><annotation encoding="application/x-tex">Postordre(x(t_1,t_2))\;=\;Postordre(t_1)\;\cdot{}\;Postordre(t_2)\;\cdot{}\;x</annotation></semantics></math></p></li>
+<li><p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mi>o</mi><mi>s</mi><mi>t</mi><mi>o</mi><mi>r</mi><mi>d</mi><mi>r</mi><mi>e</mi><mo stretchy="false" form="prefix">(</mo><mo stretchy="false" form="prefix">(</mo><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">Postordre(()) = ()</annotation></semantics></math>,
+és a dir, el postordre de l’arbre buit és l’arbre buit.</p></li>
+</ul>
+<p><span><strong>Exercici:</strong></span></p>
+<p>Haureu d’implementar una funció
+<span><strong>RECURSIVA</strong></span> que rebrà un arbre binari
+d’enters. La funció haurà de retornar un altre arbre binari d’enters,
+amb exactament la mateixa estructura (conjunt de posicions) que el que
+s’ha rebut d’entrada, i a on cada node guardarà la posició d’aquell node
+en el recorregut en postordre de l’arbre.</p>
+<pre><code>// Pre:  Sigui T el valor inicial de l&#39;arbre t que es rep com a paràmetre.
+// Post: Sigui T&#39; l&#39;arbre retornat. T i T&#39; tenen exactament la mateixa estructura.
+//       Sigui n1,n2,...,nk els nodes de T&#39; en el recorregut en postordre de T&#39;.
+//       Llavors, n1 guarda el valor 1, n2 guarda el valor 2, ..., nk guarda el valor k.
+BinTree&lt;int&gt; postorderTree(BinTree&lt;int&gt; t);</code></pre>
+<p>Aquí tenim un exemple de comportament de la funció:</p>
+<pre><code>postorderTree(0(0(0(0,0(0,0)),0(0,0(0,))),0)) = 12(10(5(1,4(2,3)),9(6,8(7,))),11)
+
+                  0         =&gt;                    12
+                  |                               |
+              ---- ----                       ---- ----
+             |         |                     |         |
+             0         0                     10        11
+             |                               |
+      ------- -------                 ------- -------
+     |               |               |               |
+     0               0               5               9
+     |               |               |               |
+ ---- ----       ---- ----       ---- ----       ---- ----
+|         |     |         |     |         |     |         |
+0         0     0         0     1         4     6         8
+          |               |               |               |
+      ---- ----       ----            ---- ----       ----
+     |         |     |               |         |     |
+     0         0     0               2         3     7</code></pre>
+<p>Fixeu-vos que l’enunciat d’aquest exercici ja ofereix uns fitxers que
+haureu d’utilitzar per a compilar:
+<span><code>main.cc, BinTree.hh, postorderTree.hh</code></span>. Només
+cal que creeu <span><code>postorderTree.cc</code></span>, posant-hi els
+includes que calguin i implementant la funció
+<span><code>postorderTree</code></span>. Només cal que pugeu
+<span><code>postorderTree.cc</code></span> al jutge.</p>
+<h2 class="unnumbered" id="entrada">Entrada</h2>
+<p>La primera linia de l’entrada descriu el format en el que es
+descriuen els arbres, o bé INLINEFORMAT o bé VISUALFORMAT. Després venen
+un nombre arbitrari de casos. Cada cas consisteix en una descripció d’un
+arbre un arbre binari d’enters (amb només el valor 0 als nodes, tot i
+que això és irrellevant). Fixeu-vos en que el programa que us oferim ja
+s’encarrega de llegir aquestes entrades. Només cal que implementeu la
+funció abans esmentada.</p>
+<h2 class="unnumbered" id="sortida">Sortida</h2>
+<p>Per a cada cas, cal escriure l’arbre binari resultant de cridar a la
+funció abans esmentada amb l’arbre d’entrada. Fixeu-vos en que el
+programa que us oferim ja s’encarrega d’escriure aquesta sortida. Només
+cal que implementeu la funció abans esmentada.</p>
+<h2 class="unnumbered" id="observació">Observació</h2>
+<p>La vostra funció i subfuncions que creeu han de treballar només amb
+arbres. Heu de trobar una solució
+<span><strong>RECURSIVA</strong></span> del problema. Avaluació sobre 10
+punts:</p>
+<ul>
+<li><p>Solució lenta: 5 punts.</p></li>
+<li><p>solució ràpida: 10 punts.</p></li>
+</ul>
+<p>Entenem com a solució ràpida una que és correcta, de cost lineal i
+capaç de superar els jocs de proves públics i privats. Entenem com a
+solució lenta una que no és ràpida, però és correcta i capaç de superar
+els jocs de proves públics.</p>
+<h2 class="unnumbered" id="informació-del-problema">Informació del
+problema</h2>
+<p><span>Autoria:</span> PRO2</p>
+<p><span>Generació:</span> 2026-01-25T17:01:21.755Z</p>
+<p>© <em>Jutge.org</em>, 2006–2026.<br />
+<a href="https://jutge.org">https://jutge.org</a></p>
