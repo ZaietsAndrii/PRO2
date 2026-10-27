@@ -1,0 +1,82 @@
+<h1 id="evaluar-expresiones-binarias-1">Evaluar expresiones binarias
+(1)</h1>
+<p>En este ejercicio consideraremos árboles que representan expresiones
+binarias sobre los operadores <code>+</code>, <code>-</code>,
+<code>*</code>, y sobre operandos naturales. Por ejemplo, el siguiente
+árbol representa la expresión
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>−</mo><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>4</mn><mo>×</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">5 - (3 + (4 \times 2))</annotation></semantics></math>.</p>
+<pre><code>-
+|-- 5
+&#39;-- +
+    |-- 3
+    &#39;-- *
+        |-- 4
+        &#39;-- 2</code></pre>
+<p>Todos los nodos del árbol que son hojas contienen un valor natural, y
+los nodos con hijos siempre tienen 2 y su valor es siempre un operador.
+No hay subárboles vacíos.</p>
+<p>Implementad, pues, la siguiente función:</p>
+<pre><code>/**
+ * @brief Avalua un arbre no buit que representa una expressió binària.
+ *
+ * L&#39;expressió binària és sobre els naturals i els operadors +, -, i *.
+ * Les operacions de l&#39;arbre no produeixen errors de sobreeiximent
+ * (_overflow_).
+ *
+ * @pre L&#39;arbre és no buit i l&#39;expressió binària és correcta.
+ *
+ * @param t Arbre que representa l&#39;expressió binària.
+ * @return Resultat de l&#39;avaluació de l&#39;expressió.
+ */
+int evaluate(BinTree&lt;string&gt; t);</code></pre>
+<h2 class="unnumbered" id="observación">Observación</h2>
+<p>Los ficheros públicos (icono del gatito) contienen:</p>
+<table>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>bintree.hh</code></td>
+<td style="text-align: left;">la clase <code>BinTree</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>bintree-io.hh</code></td>
+<td style="text-align: left;">la entrada/salida de
+<code>BinTree</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>util.hh</code> y
+<code>util.cc</code></td>
+<td style="text-align: left;">un módulo de utilidades con
+<code>is_number</code> y <code>string_to_int</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>eval.hh</code></td>
+<td style="text-align: left;">la declaración de la función a
+implementar</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>main.cc</code></td>
+<td style="text-align: left;">el programa principal</td>
+</tr>
+</tbody>
+</table>
+<p>También hay un <code>Makefile</code> y el directorio
+<code>.vscode</code> que tiene la configuración para compilar y depurar
+con VSCode.</p>
+<p>Hay que implementar <code>evaluate</code> en un <strong>fichero
+<code>.cc</code> nuevo</strong>, compilar, y finalmente <strong>enviar
+solo el fichero con la función</strong>.</p>
+<h2 class="unnumbered" id="entrada">Entrada</h2>
+<p>Cada caso consiste en una representación textual de una expresión
+binaria del tipo definido. (Esta lectura ya la hace el programa
+principal.)</p>
+<h2 class="unnumbered" id="salida">Salida</h2>
+<p>Para cada caso, la salida es el resultado de evaluar la expresión,
+cada resultado en una línea separada. (Esto también lo hace el programa
+principal.)</p>
+<h2 class="unnumbered" id="información-del-problema">Información del
+problema</h2>
+<p><span>Autoría:</span> Unknown<br />
+<span>Traducción:</span> Pau Fernández</p>
+<p><span>Generación:</span> 2026-03-24T14:00:06.172Z</p>
+<p>© <em>Jutge.org</em>, 2006–2026.<br />
+<a href="https://jutge.org">https://jutge.org</a></p>

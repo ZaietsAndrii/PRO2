@@ -1,0 +1,66 @@
+<h1 id="poda-un-arbre-binari-sense-repeticions">Poda un arbre binari
+sense repeticions</h1>
+<p>Implementeu la funció següent:</p>
+<pre><code>/**
+ * @brief Poda les branques amb valor `x` d&#39;un arbre binari 
+ *        sense repeticions de valors.
+ *
+ * Retorna un nou arbre binari que és una còpia de `t`
+ * però sense les branques que contenen el valor `x`.
+ * Alhora retorna si la poda ha tingut èxit o no s&#39;ha podat res.
+ * 
+ * @param t Arbre binari amb tots els valors diferents.
+ * @param x Valor de les branques a podar.
+ *
+ * @pre `t` és un arbre binari a on tots els nodes tenen _valors diferents_.
+ *
+ * @return Retorna una parella (`std::pair`) amb l&#39;arbre podat 
+ *         i un booleà que és `true` si s&#39;ha podat alguna branca 
+ *         i `false` si l&#39;arbre resultat és igual que `t`.
+ */
+std::pair&lt;pro2::BinTree&lt;int&gt;, bool&gt; prune_tree(pro2::BinTree&lt;int&gt; t, int x);  </code></pre>
+<h2 class="unnumbered" id="observació">Observació</h2>
+<p>Els fitxers públics (icona del gatet) contenen:</p>
+<table>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>bintree.hh</code></td>
+<td style="text-align: left;">la classe <code>BinTree</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>bintree-io.hh</code></td>
+<td style="text-align: left;">l’entrada/sortida de
+<code>BinTree</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>prune.hh</code></td>
+<td style="text-align: left;">declaració de <code>prune_tree</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>main.cc</code></td>
+<td style="text-align: left;">el programa principal</td>
+</tr>
+</tbody>
+</table>
+<p>També hi ha un <code>Makefile</code> i el directori
+<code>.vscode</code> que té la configuració per compilar i depurar amb
+VSCode.</p>
+<p>Cal implementar <code>evaluate</code> en un <strong>fitxer
+<code>.cc</code> nou</strong>, compilar, i finalment <strong>enviar
+només el fitxer amb la funció</strong>.</p>
+<h2 class="unnumbered" id="entrada">Entrada</h2>
+<p>Cada cas consisteix en una representació textual d’un arbre d’enters
+(<code>t</code>) seguit d’un enter, que és el valor a podar
+(<code>x</code>). (Això ja ho fa el <code>main</code> que es dóna.)</p>
+<h2 class="unnumbered" id="sortida">Sortida</h2>
+<p>Per a cada cas, la sortida és l’arbre resultant de la poda, cada
+resultat en una línia separada. Si no s’ha podat res, s’escriu un
+missatge &quot;No s’ha trobat <code>x</code>&quot;, amb el valor concret
+d’<code>x</code>. (Això també ho fa el <code>main</code> que es
+dóna.)</p>
+<h2 class="unnumbered" id="informació-del-problema">Informació del
+problema</h2>
+<p><span>Autoria:</span> Borja Valles i Pau Fernández</p>
+<p><span>Generació:</span> 2026-01-25T13:00:02.333Z</p>
+<p>© <em>Jutge.org</em>, 2006–2026.<br />
+<a href="https://jutge.org">https://jutge.org</a></p>

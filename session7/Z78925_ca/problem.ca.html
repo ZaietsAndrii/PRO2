@@ -1,0 +1,84 @@
+<h1 id="avaluar-expressions-binàries-amb-variables">Avaluar expressions
+binàries amb variables</h1>
+<p>En aquest exercici considerarem arbres que representen expressions
+sobre els operadors <code>+</code>, <code>-</code>, <code>*</code>, i
+sobre operands naturals i variables (una variable serà una seqüència no
+buida de lletres minúscules).</p>
+<p>Per exemple, el següent arbre representa l’expressió
+<code>(3 + x * 2) - y</code></p>
+<pre><code>-
+|-- +
+|   |-- 3
+|   &#39;-- *
+|       |-- x
+|       &#39;-- 2
+&#39;-- y</code></pre>
+<p>Per avaluar una expressió com aquesta, necessitarem un
+<em>diccionari</em> que relaciona cada variable amb el valor que conté
+(un <code>map&lt;string, int&gt;</code>).</p>
+<p>Implementeu, doncs, la funció següent:</p>
+<pre><code>/**
+ * @brief Avalua una expressió binària amb variables
+ *
+ * L&#39;expressió és sobre els naturals i els operadors `+`, `-`, i `*`.
+ * A més, hi ha un diccionari `env` que conté parelles amb cada 
+ * variable i el seu valor per a un conjunt de variables que poden 
+ * aparèixer a l&#39;arbre.
+ *
+ * @param t Arbre amb l&#39;expressió binària.
+ * @param env Diccionari amb parelles (nom de variable, valor). Aquest 
+ *            diccionari no es pot modificar.
+ *
+ * @pre `t` és no buit. Totes les variables que apareixen a `t`
+ *       estan definides a `env`. Les operacions expressades per
+ *       l&#39;arbre no produeixen errors d&#39;_overflow_
+ **/
+int tree_eval_env(BinTree&lt;string&gt; t, const map&lt;string, int&gt;&amp; env);</code></pre>
+<h2 class="unnumbered" id="observació">Observació</h2>
+<p>Els fitxers públics (icona del gatet) contenen:</p>
+<table>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>main.cc</code></td>
+<td style="text-align: left;">el programa principal</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>bintree.hh</code></td>
+<td style="text-align: left;">la classe <code>BinTree</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>bintree-io.hh</code></td>
+<td style="text-align: left;">l’entrada/sortida de
+<code>BinTree</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>util.hh</code> i
+<code>util.cc</code></td>
+<td style="text-align: left;">un mòdul d’utilitats:
+<code>is_number</code>, <code>is_var_name</code> i
+<code>string_to_int</code></td>
+</tr>
+</tbody>
+</table>
+<p>També hi ha un <code>Makefile</code> i el directori
+<code>.vscode</code> que té la configuració per compilar i depurar amb
+VSCode.</p>
+<p>Cal implementar <code>tree_eval_env</code> en un <strong>fitxer
+<code>.cc</code> nou</strong>, compilar, i finalment <strong>enviar
+només el fitxer amb la funció</strong>.</p>
+<h2 class="unnumbered" id="entrada">Entrada</h2>
+<p>L’entrada consisteix en una seqüència de parelles d’arbres i
+assignacions de variables. Cada grup d’assignacions de variables
+simplement és una línea amb parelles amb el nom d’una variable i el seu
+valor, separat per espais. (D’això se n’encarrega el programa principal
+ja disponible als fitxer públics.)</p>
+<h2 class="unnumbered" id="sortida">Sortida</h2>
+<p>Per a cada cas, la sortida és el resultat d’avaluar l’expressió, cada
+resultat en una línia separada. (Això també ho fa el programa
+principal.)</p>
+<h2 class="unnumbered" id="informació-del-problema">Informació del
+problema</h2>
+<p><span>Autoria:</span> Pau Fernández</p>
+<p><span>Generació:</span> 2026-03-24T11:37:57.862Z</p>
+<p>© <em>Jutge.org</em>, 2006–2026.<br />
+<a href="https://jutge.org">https://jutge.org</a></p>

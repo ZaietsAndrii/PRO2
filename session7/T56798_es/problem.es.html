@@ -1,0 +1,89 @@
+<h1 id="árbol-de-múltiplos">Árbol de múltiplos</h1>
+<p>Decimos que un árbol binario de números naturales
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>
+es un árbol &quot;de múltiplos&quot; cuando, para todo nodo que no sea una hoja,
+los valores de las raíces de los subárboles izquierdo y derecho,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>E</mi><annotation encoding="application/x-tex">E</annotation></semantics></math>
+y
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>,
+si no son vacíos, son múltiplos del valor en la raíz de
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>.
+Consideraremos que un múltiplo de
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+es un natural
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mi>n</mi><mi>k</mi></mrow><annotation encoding="application/x-tex">m = nk</annotation></semantics></math>
+tal que
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>&gt;</mo><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">k &gt;= 1</annotation></semantics></math>.
+Por ejemplo, el siguiente árbol es de múltiplos:</p>
+<pre><code>1
+|- 2
+|  |- 4
+|  &#39;- #
+&#39;- 3
+   |- 9
+   &#39;- 6
+      |- 6
+      &#39;- 12</code></pre>
+<p>Haz una función <code>arbre_de_multiples</code> con cabecera:</p>
+<pre><code>/**
+ * @brief Determina si un árbol es &quot;de múltiplos&quot;
+ *
+ * @param  t  Un árbol binario de naturales
+ *
+ * @returns  `true` si `t` es un árbol de múltiplos
+ *           `false` en caso contrario.
+ */
+bool arbre_de_multiples(BinTree&lt;int&gt; t);</code></pre>
+<h2 class="unnumbered" id="observación">Observación</h2>
+<p>Los archivos públicos (icono del gatito) contienen:</p>
+<table>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>main.cc</code></td>
+<td style="text-align: left;">el programa principal, con la
+entrada/salida ya hecha</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>bintree.hh</code></td>
+<td style="text-align: left;">la clase
+<code>BinTree&lt;T&gt;</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>bintree-io.hh</code></td>
+<td style="text-align: left;">la entrada/salida de
+<code>BinTree&lt;T&gt;</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>bintree-inline.hh</code></td>
+<td style="text-align: left;">la entrada/salida &quot;inline&quot; de
+<code>BinTree&lt;T&gt;</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>Makefile</code></td>
+<td style="text-align: left;">para compilar con <code>make</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>.vscode</code></td>
+<td style="text-align: left;">para compilar y debuggar con VSCode</td>
+</tr>
+</tbody>
+</table>
+<p>Hay que implementar <code>arbre_de_multiples</code> en un
+<strong>archivo <code>.cc</code> nuevo</strong>, compilar, y finalmente
+<strong>enviar solo el archivo con la función</strong> y funciones
+auxiliares si son necesarias.</p>
+<h2 class="unnumbered" id="entrada">Entrada</h2>
+<p><em>(Esto ya lo hace el programa principal dado)</em>. La entrada
+comienza con &quot;<code>visual</code>&quot; o &quot;<code>inline</code>&quot; para indicar
+el formato de los árboles de entrada. Después viene una secuencia de
+árboles en el formato indicado.</p>
+<h2 class="unnumbered" id="salida">Salida</h2>
+<p><em>(Esto también lo hace el programa principal dado)</em>. La salida
+son los <code>string</code>s resultantes de llamar a la función
+<code>arbre_de_multiples</code>, un resultado por línea.</p>
+<h2 class="unnumbered" id="información-del-problema">Información del
+problema</h2>
+<p><span>Autoría:</span> Mª Lluïsa Bonet i Pau Fernández</p>
+<p><span>Generación:</span> 2026-03-24T13:59:11.908Z</p>
+<p>© <em>Jutge.org</em>, 2006–2026.<br />
+<a href="https://jutge.org">https://jutge.org</a></p>
