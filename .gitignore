@@ -2,3 +2,17 @@
 *.exe
 out.txt
 .DS_Store
+
+# build outputs
+program
+program1
+a.out
+
+# core dumps
+core
+*.core
+
+# archives and browser captures
+*.tar
+*.tgz
+*.har
