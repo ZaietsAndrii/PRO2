@@ -1,0 +1,68 @@
+<h1 id="arbre-màxim">Arbre màxim</h1>
+<p>Implementeu una funció <span><strong>RECURSIVA</strong></span> que,
+donats dos arbres binaris d’enters positius, obté un nou arbre que
+conté, per a cada posició, el màxim dels valors dels dos arbres de
+partida en les mateixes corresponents posicions. En cas que un dels
+arbres no tingui un valor definit en una posició, s’agafa el valor de
+l’altre arbre. Aquesta és la capcelera:</p>
+<pre><code>// Pre: Rep dos arbres binaris d&#39;enters positius t1 i t2.
+// Post: Retorna un arbre, on a la seva arrel hi ha el màxim de les arrels de t1,t2,
+// en l&#39;arrel del fill esquerre hi ha el màxim de les arrels dels fills esquerre de t1,t2,
+// en l&#39;arrel del fill dret hi ha el màxim de les arrels dels fills drets de t1,t2,
+// i així successivament.
+// Quan un dels arbres no té valors definits en alguna posició, l&#39;arbre resultant hi té
+// el valor de l&#39;altre arbre en aquella posició.
+BinTree&lt;int&gt; maximumTree(BinTree&lt;int&gt; t1,BinTree&lt;int&gt; t2)
+</code></pre>
+<p>Aquí tenim un exemple d’entrada de la funció i la seva corresponent
+sortida:</p>
+<pre><code>maximumTree(        8              ,            9       )
+                    |                           |
+             ------- -------                ----
+            |               |              |
+            8               8              7
+            |               |              |
+             ----       ---- ----      ----
+                 |     |         |    |
+                 5     2         8    9
+
+=&gt;
+
+             9
+             |
+      ------- -------
+     |               |
+     8               8
+     |               |
+ ---- ----       ---- ----
+|         |     |         |
+9         5     2         8</code></pre>
+<p>Fixeu-vos que l’enunciat d’aquest exercici ja ofereix uns fitxers que
+haureu d’utilitzar per a compilar:
+<span><code>main.cc BinaryTree.hh maximumTree.hh</code></span>. Només
+cal que creeu <span><code>maximumTree.cc</code></span>, posant-hi els
+includes que calguin i implementant la funció
+<span><code>maximumTree</code></span>. Només cal que pugeu
+<span><code>maximumTree.cc</code></span> al jutge.</p>
+<h2 class="unnumbered" id="entrada">Entrada</h2>
+<p>La primera linia de l’entrada descriu el format en el que es
+descriuen els arbres, o bé INLINEFORMAT o bé VISUALFORMAT. Després venen
+un nombre arbitrari de casos. Cada cas consisteix en una descripció de
+dos arbres binaris d’enters. Fixeu-vos en que el programa que us oferim
+ja s’encarrega de llegir aquestes entrades. Només cal que implementeu la
+funció abans esmentada.</p>
+<h2 class="unnumbered" id="sortida">Sortida</h2>
+<p>Per a cada cas, cal escriure l’arbre binari resultant de calcular el
+màxim entre els dos arbres d’entrada. Fixeu-vos en que el programa que
+us oferim ja s’encarrega d’escriure aquesta sortida. Només cal que
+implementeu la funció abans esmentada.</p>
+<h2 class="unnumbered" id="observació">Observació</h2>
+<p>La vostra funció i subfuncions que creeu han de treballar només amb
+arbres. Heu de trobar una solució
+<span><strong>RECURSIVA</strong></span> del problema.</p>
+<h2 class="unnumbered" id="informació-del-problema">Informació del
+problema</h2>
+<p><span>Autoria:</span> PRO2</p>
+<p><span>Generació:</span> 2026-01-25T16:29:17.077Z</p>
+<p>© <em>Jutge.org</em>, 2006–2026.<br />
+<a href="https://jutge.org">https://jutge.org</a></p>

@@ -17,8 +17,15 @@ using namespace std;
  *
  * @pre   `skip` >= 0
  */
-void remove_zeros_skipping(list<pair<string, int>>& L, int skip);
-
+void remove_zeros_skipping(list<pair<string, int>>& L, int skip) {
+    list<pair<string, int>>::iterator it = L.begin();
+    while(it != L.end()) {
+        if (it->second == 0 && skip > 0) { ++it; --skip; }
+        else if (it->second == 0) it = L.erase(it);
+        else ++it;
+    }
+}
+/*
 int read_int(string line) {
     istringstream iss(line);
     int n;
@@ -58,3 +65,4 @@ int main() {
         show_list_of_pairs(L);
     }
 }
+*/
