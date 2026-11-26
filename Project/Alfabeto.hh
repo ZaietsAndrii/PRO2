@@ -88,7 +88,11 @@ private:
     // las cabeceras de métodos privados que puedan serte útiles
     // Solo podéis hacer cambios en esta parte, no se puede hacer NINGUN
     // CAMBIO en el public:
+    string id;
+    bool isSpecial;
     string alph;
     int numMsgs;
+
+    bool isInterval() const;
 };
 #endif
