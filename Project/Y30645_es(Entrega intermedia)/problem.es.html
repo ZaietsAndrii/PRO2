@@ -1,0 +1,82 @@
+<h1 id="práctica-de-pro2---q1-2026-2027---entrega-intermedia">Práctica
+de PRO2 - Q1-2026-2027 - Entrega intermedia</h1>
+<p>Este problema es el único canal disponible para realizar
+<span><strong>la entrega intermedia</strong></span> de la práctica.
+Tened en cuenta que</p>
+<ul>
+<li><p>El plazo de entrega acaba el viernes 27 de noviembre, a las
+23:59.</p></li>
+<li><p>Esta entrega se tendrá en cuenta de cara a la nota de
+“Supervisión de la práctica”, no tiene ningún impacto sobre la nota de
+“Examen de la práctica”.</p></li>
+<li><p>Pueden realizarse tantas entregas como se quiera, pero vuestro
+profesor de laboratorio solo tendrá en cuenta el último envío realizado
+dentro de plazo.</p></li>
+</ul>
+<h2 class="unnumbered" id="observación">Observación</h2>
+<p>El Jutge prueba vuestras entregas mediante 4 juegos de pruebas:</p>
+<ul>
+<li><p>sample: el juego de pruebas público</p></li>
+<li><p>privat1: situaciones que no aparecen en el público, nunca
+cifrados/descifrados por permutación</p></li>
+<li><p>privat2: mucho de todo: alfabetos, mensajes y operaciones de
+cifrar/descifrar por sustitución</p></li>
+<li><p>privat3: mensajes grandes</p></li>
+</ul>
+<p>En un fichero llamado <span><code>practica.tar</code></span> tenéis
+que entregar</p>
+<ul>
+<li><p>Los ficheros <span><code>.hh</code></span> y
+<span><code>.cc</code></span> de las clases y el programa principal
+adecuadamente comentados. La calidad del código y los comentarios serán
+muy tenidas en cuenta. En los ficheros <span><code>.hh</code></span> no
+se habrá hecho ninguna alteración de la parte <code>public</code> de los
+ficheros que se os proporcionaron. No incluyáis en el fichero entregado
+ficheros <span><code>.o</code></span>, <span><code>.exe</code></span> o
+similares</p></li>
+<li><p>El fichero Makefile, que usaremos para generar y probar el
+ejecutable; un Makefile incorrecto puede dar lugar a malos resultados en
+el Jutge</p></li>
+</ul>
+<p>Tened en cuenta las siguientes restricciones:</p>
+<ul>
+<li><p>El fichero que contiene el programa principal ha de llamarse
+<span><code>program.cc</code></span></p></li>
+<li><p>El Makefile ha de generar un ejecutable llamado
+<span><code>program.exe</code></span></p></li>
+<li><p>Es importante que uséis las opciones de compilación del Jutge de
+PRO2 (ved Documentation
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>→</mo><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math>
+Compilers
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>→</mo><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math>
+PRO2 en <a href="https://www.jutge.org/" class="uri">https://www.jutge.org/</a>)</p></li>
+<li><p>No usar la opción <span><code>-D_GLIBCXX_DEBUG</code></span> o
+usarla de forma incorrecta podrá ser penalizado</p></li>
+</ul>
+<p>Producid el fichero <span><code>practica.tar</code></span> con la
+instrucción Linux</p>
+<pre><code>tar -cvf practica.tar file1 file2 file3 ...</code></pre>
+<p>desde el directorio/carpeta donde tengás los ficheros que vais a
+entregar. Incluid esta instrucción en vuestro Makefile, de forma que el
+<span><code>.tar</code></span> se pueda generar ejecutando
+<span><code>make practica.tar</code></span>. Con eso reduciréis el
+riesgo de error en sucesivas entregas. El Jutge no acepta
+<span><code>.tar</code></span> donde los ficheros están dentro de
+carpetas. Recomendamos usar <span><code>GNU tar</code></span> para
+reducir el riesgo de que el fichero
+<span><code>practica.tar</code></span> sea incompatible con el Jutge. No
+habéis de incluir <span><code>BinTree.hh</code></span> en
+<span><code>practica.tar</code></span>, pero sí todos los otros
+(<span><code>Alfabeto.hh</code></span>,
+<span><code>Mensaje.hh</code></span>, …) ya que la parte
+<code>private</code> de cada uno de ellos la habéis definido vosotros.
+Recordad que en esta entrega intermedia no se requiere que la clase
+<span class="sans-serif">CjtAlfabetos</span> la hayáis implementado
+usando memoria dinámica y apuntadores, podéis subir una implementación
+que use contenedores de la STL.</p>
+<h2 class="unnumbered" id="información-del-problema">Información del
+problema</h2>
+<p><span>Autoría:</span> Profesorado de PRO2</p>
+<p><span>Generación:</span> 2026-11-14T19:25:00.894Z</p>
+<p>© <em>Jutge.org</em>, 2006–2026.<br />
+<a href="https://jutge.org">https://jutge.org</a></p>
