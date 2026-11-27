@@ -63,6 +63,8 @@ void Alfabeto::dec() {
     numMsgs--;
 }
 
+// According the specification we need to read and store id. 
+// Why do we need it? It isn't possible to access it outside and inside it isn't used.
 void Alfabeto::read() {
     cin >> id;
     string rest;

@@ -2,6 +2,7 @@
 #define _CJT_ALFABETOS
 #include <string>
 #include "Alfabeto.hh"
+#include <map>
 
 
 using namespace std;
@@ -129,5 +130,7 @@ private:
     // CAMBIO en el public:
     // Ha de usarse obligatoriamente memoria dinámica para la implementación final de esta clase
     // y no usar ninguno de los contenedores (vector, list, map, ...) de la STL
+    map<string, Alfabeto> idToAlph;
+    map<string, Alfabeto>::iterator itAlphOfInterest;
 };
 #endif
