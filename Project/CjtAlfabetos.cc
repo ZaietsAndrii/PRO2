@@ -82,9 +82,8 @@ void CjtAlfabetos::read() {
 }
 
 void CjtAlfabetos::print() const {
-    map<string, Alfabeto>::const_iterator it = idToAlph.begin();
-    for (int i = 1; i < idToAlph.size() + 1; i++, ++it)
-    {
+    int i = 1;
+    for (map<string, Alfabeto>::const_iterator it = idToAlph.begin(); it != idToAlph.end(); ++it, ++i) {
         cout << i << ". " << it->first << endl;
         it->second.print();
     }

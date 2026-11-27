@@ -1,6 +1,7 @@
 #ifndef _CJT_MENSAJES
 #define _CJT_MENSAJES
 #include <string>
+#include <map>
 // añadir aqui #include's adicionales necesarios para definir la representación
 // de la clase
 
@@ -107,7 +108,7 @@ private:
     // las cabeceras de métodos privados que puedan serte útiles
     // Solo podéis hacer cambios en esta parte, no se puede hacer NINGUN
     // CAMBIO en el public:
-
+      map<string, Mensaje> idToMsg;
 
 };
 #endif
