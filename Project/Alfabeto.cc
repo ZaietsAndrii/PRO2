@@ -72,8 +72,6 @@ void Alfabeto::read() {
 }
 
 void Alfabeto::print() const {
-    if (!id.empty()) cout << id << endl;
-
     if (isSpecial) cout << "especial [" << alph[0] << ".." << alph[alph.size() - 1] << "] " << numMsgs << " mensajes" << endl;
     else cout << "normal " << "\"" << alph << "\" " << numMsgs << " mensajes" << endl;
 }
